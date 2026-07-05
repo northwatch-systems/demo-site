@@ -1,0 +1,8 @@
+Blackridge Demo UI
+© 2026 Northwatch Systems. All rights reserved.
+
+This demonstration, including its code and data files, is proprietary.
+Copying, redistribution, modification, or rebranding is prohibited.
+The build carries identifying markers; copies are traceable.
+
+Contact: founders@northwatch.systems
